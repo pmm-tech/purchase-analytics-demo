@@ -8,19 +8,28 @@ purchase-order figures, warehouse provenance and operator names are invented for
 the demo. No production or client data is present.
 
 Two surfaces:
-- **Mobile app** — exception list (with a "sudah dicek" group), purchase recap (the
-  nota first: supplier, amount, cash/giro, due date and the month's remaining budget;
-  then category lines), nota history with void, row detail with per-stage percentages,
-  cycle comparison by nota date or receipt date, profile
+- **Mobile app** — exception list (budget card, PESAN sort button, a "sudah dicek"
+  group), purchase recap (the nota first: supplier, amount, cash/giro, due date and the
+  month's remaining budget; then category lines), nota history with filters, void and
+  "giro terbit", row detail with per-stage percentages, cycle comparison by nota date or
+  receipt date, profile, and **Statistik** (Jakarta/Medan totals, remaining budget, a
+  group pie by Rp or Qty)
 - **Backoffice portal** — claim queue, persons, devices, target (par) editor, budget
+  (every input with a hand-picked date)
 - **Design language** — the token set, lane/stamp library and measured contrast
 
-**What's new (2026-11-29):** the user feedback from the November demo — the nota
+**What's new (2026-12-01):** the second demo's feedback and a Statistik screen — dated
+budget inputs, sorting the PESAN lane, a home budget card, recap history filters
+(supplier, nota date, parent category, giro status), marking a giro as issued, and
+Statistik under Profil. Supplier origins and the category groups are invented too.
+
+**Earlier (2026-11-29):** the user feedback from the November demo — the nota
 step, the nota ledger, "sudah dicek", percentages per stage, the receipt-date view,
 and a read-only budget by payment month. Supplier names, amounts and budget figures
 are invented too.
 
-Deep links work, e.g. `?surface=mobile&screen=recap` or `?surface=portal&screen=budget`.
+Deep links work, e.g. `?surface=mobile&screen=statistics`, `?surface=mobile&screen=recap-history`
+or `?surface=portal&screen=budget`.
 
 This repository contains only build output. Source and the real dataset live in
 the private repository.
