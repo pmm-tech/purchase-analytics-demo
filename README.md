@@ -23,7 +23,9 @@ Two surfaces:
 first, with each row showing *tercukupi N%* beside its *kurang*; the budget card on
 home and Statistik spans six payment months (a month without a base reads —); and the
 recap history gains an independent *Jatuh tempo / bayar* date chip (giro by due date,
-cash by nota date).
+cash by nota date). The seeded PESAN pair is tuned to show the trade users chose: a
+nearly empty category (10%, smaller shortfall) sorts above a half-empty one (50%,
+larger shortfall).
 
 **Earlier (2026-12-01):** the second demo's feedback and a Statistik screen — dated
 budget inputs, sorting the PESAN lane, a home budget card, recap history filters
