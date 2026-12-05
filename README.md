@@ -20,7 +20,14 @@ Two surfaces:
   (every input with a hand-picked date)
 - **Design language** — the token set, lane/stamp library and measured contrast
 
-**What's new (2026-12-05):** Resolved 54–60 — a recap can be saved as a **draft**
+**What's new (2026-12-05, rev1):** the season calendar locks only the periods
+that are past — the current and future periods can be corrected in season and start
+date, the old entry kept as superseded, the current period is marked *sekarang* on the
+year bar, and an edit that moves today's season confirms *Musim aktif berubah … berlaku
+segera* and applies at once. On the phone, Qty nota moved to its own half-width row
+under the nominal, so no field or focus ring overflows a 360dp card.
+
+**Earlier (2026-12-05):** Resolved 54–60 — a recap can be saved as a **draft**
 (supplier and nota date only, finished later by the same person, pinned above the
 history), the nota carries a typed **qty nota** with a *Jumlah baris / qty nota* check
 and a *Qty tidak cocok* badge, and every target is now **seasonal** (Ramai / Normal /
