@@ -15,11 +15,24 @@ Two surfaces:
   dates, parent category, giro status), void and "giro terbit", row detail with
   per-stage percentages, cycle comparison by nota date or receipt date, profile, and
   **Statistik** (Jakarta/Medan totals, remaining budget, a group pie by Rp or Qty)
-- **Backoffice portal** — claim queue, persons, devices, target (par) editor, budget
+- **Backoffice portal** — claim queue, persons, devices, a read-only seasonal target
+  editor with proposals, Excel import, target audit and a season calendar, budget
   (every input with a hand-picked date)
 - **Design language** — the token set, lane/stamp library and measured contrast
 
-**What's new (2026-12-04):** the demo-video answers — PESAN sorts by coverage, lowest
+**What's new (2026-12-05):** Resolved 54–60 — a recap can be saved as a **draft**
+(supplier and nota date only, finished later by the same person, pinned above the
+history), the nota carries a typed **qty nota** with a *Jumlah baris / qty nota* check
+and a *Qty tidak cocok* badge, and every target is now **seasonal** (Ramai / Normal /
+Sepi on one admin-set calendar; the *Tanggal hari ini* simulator control steps across
+the 1 Dec 2026 boundary). The portal's target editor is read-only across all three
+seasons, changes go through **proposals** that a second admin must approve, targets
+can be imported from an Excel template, every change lands in **Riwayat target**, and
+the **Kalender musim** hatches uncovered days as *Normal (bawaan)*. Two seeded admins
+and an admin switcher make the four-eyes rule demoable; approving the pending proposal
+moves a lane on the phone in the same browser.
+
+**Earlier (2026-12-04):** the demo-video answers — PESAN sorts by coverage, lowest
 first, with each row showing *tercukupi N%* beside its *kurang*; the budget card on
 home and Statistik spans six payment months (a month without a base reads —); and the
 recap history gains an independent *Jatuh tempo / bayar* date chip (giro by due date,
